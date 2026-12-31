@@ -1,7 +1,7 @@
 {
   "format": 1,
   "name": "NBA and Premier League 2026-27",
-  "made": "2026-12-30T00:00Z",
+  "made": "2026-12-31T02:13Z",
   "credit": "Data: SportsDataverse (sportsdataverse.org), CC BY 4.0. Football data provided by the Football-Data.org API",
   "note": "Premier League games come in once their time is set, about five weeks ahead.",
   "open": ["epl"],
@@ -753,7 +753,7 @@
     ["nba.2027-01-01.HOU.DAL",29980890,"nba.HOU","nba.DAL"],
     ["nba.2027-01-01.UTA.BOS",29980950,"nba.UTA","nba.BOS"],
     ["epl.2026.BHA.MUN",29981550,"epl.BHA","epl.MUN"],
-    ["epl.2026.ARS.IPS",29981640,"epl.ARS","epl.IPS"],
+    ["epl.2026.ARS.IPS",29981700,"epl.ARS","epl.IPS"],
     ["epl.2026.BRE.CRY",29981700,"epl.BRE","epl.CRY"],
     ["epl.2026.LIV.COV",29981700,"epl.LIV","epl.COV"],
     ["epl.2026.NFO.FUL",29981700,"epl.NFO","epl.FUL"],
